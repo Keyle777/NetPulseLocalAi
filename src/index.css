@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* 基础主题配置 */
+@theme {
+  /* 设置全局无衬线字体和等宽字体 */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* 自定义工具类 */
+@layer utilities {
+  /* 慢速旋转动画，用于刷新图标 */
+  .animate-spin-slow {
+    animation: spin 3s linear infinite;
+  }
+}
+
+/* 定义旋转动画帧 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 基础样式 */
+body {
+  @apply bg-[#0A0A0B] antialiased; /* 使用深色背景并开启抗锯齿 */
+}
+
+/* 自定义滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full border-4 border-[#0A0A0B];
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-zinc-700;
+}

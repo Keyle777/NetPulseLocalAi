@@ -1,0 +1,5 @@
+{
+  "name": "NetPulse AI - 智能网络管家",
+  "description": "实时监测网络延迟与稳定性，AI 自动诊断异常并提供专家级命令结果解读与修复建议。",
+  "requestFramePermissions": []
+}
